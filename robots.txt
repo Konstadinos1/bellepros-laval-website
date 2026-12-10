@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bellepros-laval-440.vercel.app/sitemap.xml
