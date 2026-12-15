@@ -11,19 +11,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bellepro's Laval — Poutine, Burgers & Smoked Meat | Casse-Croûte Autoroute 440</title>
-  <meta name="description" content="Le meilleur casse-croûte de Laval! Poutine, burgers, smoked meat, sous-marins. Sur l'autoroute 440. Livraison DoorDash. Ouvert 7 jours.">
+  <title>Bellepros Laval 440 | Poutine, burgers et smoked meat à Laval</title>
+  <meta name="description" content="Menu et heures de Bellepros Laval 440, au 5600 boulevard Robert-Bourassa. Poutine, burgers, smoked meat et sous-marins. Commande à emporter et livraison.">
   <meta name="theme-color" content="#E8202A" />
   <link rel="canonical" href="https://bellepros-laval-440.vercel.app/" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Bellepro's Laval | Poutine • Burgers • Smoked Meat" />
-  <meta property="og:description" content="Order online for fast pickup right off the 440 in Laval, or get delivery via DoorDash." />
+  <meta property="og:title" content="Bellepros Laval 440 | Poutine, burgers et smoked meat à Laval" />
+  <meta property="og:description" content="Menu et heures de Bellepros Laval 440, au 5600 boulevard Robert-Bourassa. Poutine, burgers, smoked meat et sous-marins. Commande à emporter et livraison." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://static.wixstatic.com/media/6fe983_2e49b10999514b4ead363fdc68e7d8ff~mv2.png/v1/fill/w_1200,h_630,al_c,q_85/enc_png/quality_auto/logo%20belles%20pros.png" />
-  <meta property="og:url" content="https://bellepros-laval-440.vercel.app" />
+  <meta property="og:url" content="https://bellepros-laval-440.vercel.app/" />
   <meta property="og:locale" content="fr_CA" />
-  <meta property="og:site_name" content="Bellepro's Laval" />
+  <meta property="og:site_name" content="Bellepros Laval 440" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -89,8 +89,8 @@
 
     /* Scroll reveal — elements start hidden, JS reveals on scroll */
     .reveal {
-      opacity: 0;
-      transform: translateY(40px);
+      opacity: 1;
+      transform: translateY(0);
       transition: opacity 0.7s ease-out, transform 0.7s ease-out;
     }
     .reveal.visible {
@@ -146,226 +146,66 @@
 
   <!-- Schema Markup (JSON-LD) -->
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Bellepros Laval 440",
+  "image": "https://static.wixstatic.com/media/6fe983_2e49b10999514b4ead363fdc68e7d8ff~mv2.png",
+  "url": "https://bellepros-laval-440.vercel.app/",
+  "telephone": "+14506640025",
+  "priceRange": "$",
+  "servesCuisine": [
+    "Poutine",
+    "Canadian",
+    "Fast Food",
+    "Quebecois"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5600 Boulevard Robert-Bourassa",
+    "addressLocality": "Laval",
+    "addressRegion": "QC",
+    "postalCode": "H7E 0A5",
+    "addressCountry": "CA"
+  },
+  "openingHoursSpecification": [
     {
-      "@context": "https://schema.org",
-      "@type": "Restaurant",
-      "name": "Bellepro's Laval",
-      "image": "https://static.wixstatic.com/media/6fe983_2e49b10999514b4ead363fdc68e7d8ff~mv2.png",
-      "url": "https://bellepros-laval-440.vercel.app",
-      "telephone": "+14506640025",
-      "priceRange": "$$",
-      "servesCuisine": ["Poutine", "Canadian", "Fast Food", "Quebecois"],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "5600 Boulevard Robert-Bourassa",
-        "addressLocality": "Laval",
-        "addressRegion": "QC",
-        "postalCode": "H7E 0A5",
-        "addressCountry": "CA"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 45.5035,
-        "longitude": -73.5705
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Sunday"
-          ],
-          "opens": "10:30",
-          "closes": "20:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Thursday",
-            "Saturday"
-          ],
-          "opens": "10:30",
-          "closes": "21:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Friday"
-          ],
-          "opens": "10:30",
-          "closes": "22:00"
-        }
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Sunday"
       ],
-      "menu": "https://mylightspeed.app/XURCMOEX/C-ordering/menu",
-      "acceptsReservations": "False",
-      "hasMenu": {
-        "@type": "Menu",
-        "hasMenuSection": [
-          {
-            "@type": "MenuSection",
-            "name": "Poutines",
-            "hasMenuItem": [
-              { "@type": "MenuItem", "name": "Poutine Classique", "description": "Frites, curds frais, sauce maison" },
-              { "@type": "MenuItem", "name": "Poutine Italienne" },
-              { "@type": "MenuItem", "name": "Poutine Toute Garnie" },
-              { "@type": "MenuItem", "name": "Poutine Bacon" },
-              { "@type": "MenuItem", "name": "Poutine Viande Fumée" }
-            ]
-          },
-          {
-            "@type": "MenuSection",
-            "name": "Burgers",
-            "hasMenuItem": [
-              { "@type": "MenuItem", "name": "Hamburger" },
-              { "@type": "MenuItem", "name": "Cheeseburger" },
-              { "@type": "MenuItem", "name": "Bellepros Deluxe Burger" },
-              { "@type": "MenuItem", "name": "Philly Steak Burger" }
-            ]
-          },
-          {
-            "@type": "MenuSection",
-            "name": "Smoked Meat",
-            "hasMenuItem": [
-              { "@type": "MenuItem", "name": "Sandwich Smoked Meat", "description": "Tranches de viande fumée style Montréal" },
-              { "@type": "MenuItem", "name": "Assiette Smoked Meat" }
-            ]
-          },
-          {
-            "@type": "MenuSection",
-            "name": "Hot Dogs",
-            "hasMenuItem": [
-              { "@type": "MenuItem", "name": "Steamie" },
-              { "@type": "MenuItem", "name": "Toastie" },
-              { "@type": "MenuItem", "name": "Michigan" },
-              { "@type": "MenuItem", "name": "Bacon Cheese Dog" }
-            ]
-          },
-          {
-            "@type": "MenuSection",
-            "name": "Sous-Marins",
-            "hasMenuItem": [
-              { "@type": "MenuItem", "name": "Sous-Marin Classique" },
-              { "@type": "MenuItem", "name": "Super Sub Spécial" },
-              { "@type": "MenuItem", "name": "Sous-Marin Philly Steak" }
-            ]
-          },
-          {
-            "@type": "MenuSection",
-            "name": "Gyros & Pitas",
-            "hasMenuItem": [
-              { "@type": "MenuItem", "name": "Pita Gyro" },
-              { "@type": "MenuItem", "name": "Assiette Gyro" }
-            ]
-          },
-          {
-            "@type": "MenuSection",
-            "name": "Accompagnements",
-            "hasMenuItem": [
-              { "@type": "MenuItem", "name": "Frites" },
-              { "@type": "MenuItem", "name": "Rondelles d'Oignons" },
-              { "@type": "MenuItem", "name": "Salade de Chou" }
-            ]
-          }
-        ]
-      },
-      "sameAs": [
-        "https://www.instagram.com/belleproslaval",
-        "https://www.doordash.com/en-CA/store/belle-pros-laval-635442/",
-        "https://www.bellepros.com"
-      ]
+      "opens": "10:30",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Thursday",
+        "Saturday"
+      ],
+      "opens": "10:30",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday"
+      ],
+      "opens": "10:30",
+      "closes": "22:00"
     }
+  ],
+  "menu": "https://bellepros-laval-440.vercel.app/#menu",
+  "@id": "https://bellepros-laval-440.vercel.app/#restaurant",
+  "description": "Menu et heures de Bellepros Laval 440, au 5600 boulevard Robert-Bourassa. Poutine, burgers, smoked meat et sous-marins. Commande à emporter et livraison.",
+  "hasMap": "https://www.google.com/maps/dir/?api=1&destination=5600+Boulevard+Robert-Bourassa+Laval+QC"
+}
   </script>
 
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Quelle est la meilleure poutine à Laval?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bellepro's Laval offre la meilleure poutine de Laval avec des curds frais de fromagerie québécoise, des frites dorées et une sauce maison préparée fraîche chaque jour. Venez découvrir pourquoi nos clients nous adorent sur l'autoroute 440."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Où manger une poutine en soirée à Laval?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bellepro's Laval est ouvert 7 jours sur 7, de 10h30 à 20h du lundi au mercredi et le dimanche, à 21h le jeudi et le samedi, et à 22h le vendredi. Livraison également disponible sur DoorDash."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Quel casse-croûte est ouvert en soirée sur l'autoroute 440?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bellepro's Laval est votre casse-croûte de choix sur l'autoroute 440, ouvert en soirée jusqu'à 20h, 21h ou 22h selon la journée. Profitez de nos burgers, poutines et hot dogs."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Où trouver du smoked meat style Montréal à Laval?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pour un smoked meat authentique style Montréal à Laval, ne cherchez pas plus loin que Bellepro's Laval. Nos sandwiches sont préparés avec de la viande fumée tranchée à la main, pour une expérience gustative inoubliable."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Quel restaurant livre de la poutine sur DoorDash à Laval?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bellepro's Laval livre de la délicieuse poutine et tous vos plats préférés directement à votre porte via DoorDash. Commandez facilement en ligne pour une livraison rapide à travers Laval: https://www.doordash.com/en-CA/store/belle-pros-laval-635442/"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Quels sont les meilleurs burgers smash à Laval?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bellepro's Laval est réputé pour ses burgers smash à Laval. Des galettes croustillantes, du fromage fondant et des garnitures fraîches, servis sur un pain brioché grillé à la perfection. Le burger smash parfait vous attend."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Où manger un bon sous-marin à Laval?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pour un sous-marin savoureux à Laval, visitez Bellepro's Laval. Nous proposons une variété de sous-marins classiques et spéciaux, préparés avec des ingrédients frais et de qualité, parfaits pour un repas rapide et délicieux."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Bellepro's Laval propose quoi au menu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Le menu de Bellepro's Laval est vaste et inclut des poutines variées, des burgers smash, du smoked meat, des hot dogs classiques (steamies, toasties), des gyros, des pogos et plus encore. Il y en a pour tous les goûts, toujours préparé avec des ingrédients frais."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Quelles sont les heures d'ouverture de Bellepro's Laval?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bellepro's Laval est ouvert 7 jours sur 7, de 10h30 à 20h du lundi au mercredi et le dimanche, à 21h le jeudi et le samedi, et à 22h le vendredi."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Bellepro's Laval offre-t-il la livraison?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oui, Bellepro's Laval offre la livraison à domicile via DoorDash. Vous pouvez commander directement depuis notre menu en ligne sur DoorDash et vous faire livrer vos plats préférés rapidement à Laval: https://www.doordash.com/en-CA/store/belle-pros-laval-635442/"
-          }
-        }
-      ]
-    }
-  </script>
+  
 
 </head>
 
@@ -439,13 +279,7 @@
 
   <!-- ═══ HERO ═══ -->
   <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
-    <!-- Background Image Placeholder — Replace src with professional food photography -->
-    <div class="absolute inset-0">
-      <img src="https://static.wixstatic.com/media/6fe983_61731bcdfbdb41989082c870ace9f0d5~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_80,usm_0.66_1.00_0.01/enc_jpg/quality_auto/468542841_1172039080987135_5179442576633945456_n.jpg"
-            alt="Bellepro's poutine et casse-croûte à Laval"
-            class="w-full h-full object-cover" loading="eager" />
-      <div class="absolute inset-0 hero-overlay"></div>
-    </div>
+    <div class="absolute inset-0 hero-overlay" aria-hidden="true"></div>
 
     <!-- Hero Content -->
     <div class="relative z-10 text-center px-4 max-w-4xl mx-auto pt-16">
@@ -461,8 +295,8 @@
       <!-- Headline -->
       <h1 class="font-display text-5xl sm:text-7xl md:text-8xl text-white leading-none mb-4 animate-fade-in-up"
           style="animation-delay:0.1s; animation-fill-mode: backwards;">
-        <span data-en="QUEBEC COMFORT" data-fr="CUISINE RÉCONFORT">QUEBEC COMFORT</span><br/>
-        <span class="text-brand-gold" data-en="FOOD, DONE RIGHT" data-fr="DU QUÉBEC">FOOD, DONE RIGHT</span>
+        <span data-en="BELLEPROS LAVAL" data-fr="BELLEPROS LAVAL">BELLEPROS LAVAL</span><br/>
+        <span class="text-brand-gold" data-en="AUTOROUTE 440" data-fr="AUTOROUTE 440">AUTOROUTE 440</span>
       </h1>
 
       <!-- Subheadline -->
@@ -579,9 +413,9 @@
 
         <!-- Poutine -->
         <div class="menu-card reveal bg-brand-charcoal-light rounded-2xl overflow-hidden border border-white/5">
-          <div class="relative h-56 sm:h-48 overflow-hidden">
-            <img src="https://static.wixstatic.com/media/6fe983_61731bcdfbdb41989082c870ace9f0d5~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80/enc_jpg/quality_auto/468542841_1172039080987135_5179442576633945456_n.jpg"
-                 alt="Poutine Bellepro's Laval avec curds frais et sauce maison" class="menu-img w-full h-full object-cover" loading="lazy" />
+          <div class="relative h-48 overflow-hidden border-b border-white/10 bg-brand-charcoal">
+            <img src="https://static.wixstatic.com/media/6fe983_8e32ececa2674b548f2aa3fd0bbdedca~mv2.jpg/v1/fit/w_640,h_640,q_82,enc_jpg/poutine.jpg" srcset="https://static.wixstatic.com/media/6fe983_8e32ececa2674b548f2aa3fd0bbdedca~mv2.jpg/v1/fit/w_400,h_400,q_82,enc_jpg/poutine.jpg 400w, https://static.wixstatic.com/media/6fe983_8e32ececa2674b548f2aa3fd0bbdedca~mv2.jpg/v1/fit/w_640,h_640,q_82,enc_jpg/poutine.jpg 640w" sizes="(min-width: 1024px) 285px, (min-width: 640px) 45vw, 92vw"
+                 alt="Classic poutine with fries, cheese curds and gravy" data-alt-en="Classic poutine with fries, cheese curds and gravy" data-alt-fr="Poutine classique avec frites, fromage en grains et sauce" class="menu-img w-full h-full object-cover" style="object-position: 50% 70%;" loading="lazy" decoding="async" />
             <div class="absolute top-3 left-3 bg-brand-red text-white font-heading text-xs uppercase tracking-wide px-3 py-1 rounded-full font-bold">
               <span data-en="Signature" data-fr="Signature">Signature</span>
             </div>
@@ -599,9 +433,10 @@
 
         <!-- Burgers -->
         <div class="menu-card reveal bg-brand-charcoal-light rounded-2xl overflow-hidden border border-white/5" style="transition-delay: 0.1s;">
-          <div class="relative h-56 sm:h-48 overflow-hidden">
-            <img src="https://static.wixstatic.com/media/6fe983_5e7ec5ce2fd84629a4c1087057690a00~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80/enc_jpg/quality_auto/club-2.jpg"
-                 alt="Burger smash Bellepro's Deluxe avec bacon et champignons" class="menu-img w-full h-full object-cover" loading="lazy" />
+          <div class="relative flex h-48 items-center justify-center overflow-hidden border-b border-white/10 bg-brand-charcoal">
+            <svg class="menu-img block w-full h-full" viewBox="193 0 536 440" preserveAspectRatio="xMidYMid slice" overflow="hidden" aria-hidden="true" focusable="false">
+              <image href="https://tb-static.uber.com/prod/image-proc/processed_images/58da3a16c4ed14770d19a6d7a1794547/a1681d67ebe55c76c3af5f401619c278.jpeg" x="0" y="0" width="788" height="440" />
+            </svg>
             <div class="absolute top-3 left-3 bg-brand-gold text-brand-charcoal font-heading text-xs uppercase tracking-wide px-3 py-1 rounded-full font-bold">
               <span data-en="Fan Favourite" data-fr="Préféré des Fans">Fan Favourite</span>
             </div>
@@ -609,6 +444,7 @@
           <div class="p-6">
             <h3 class="font-display text-2xl text-white mb-2" data-en="SMASH BURGERS" data-fr="SMASH BURGERS">SMASH BURGERS</h3>
             <p class="text-white/60 text-sm mb-5" data-en="Crispy-edged patties, melted cheese, toasted brioche. Smashed to perfection." data-fr="Galette croustillante, fromage fondu, brioche grillée. Écrasée à la perfection.">Crispy-edged patties, melted cheese, toasted brioche. Smashed to perfection.</p>
+            <p class="text-white/75 text-xs mb-4" data-en="Illustrative photo: Bellepros Marché Central" data-fr="Photo à titre indicatif : Bellepros Marché Central">Illustrative photo: Bellepros Marché Central</p>
             <a href="https://mylightspeed.app/XURCMOEX/C-ordering/menu" target="_blank" rel="noopener noreferrer"
                class="flex items-center justify-center gap-2 w-full bg-brand-red hover:bg-brand-red-light text-white font-heading font-bold uppercase text-sm tracking-wide py-3 rounded-lg transition-all hover:scale-[1.03]">
               <span data-en="Order Burgers" data-fr="Commander les Burgers">Order Burgers</span>
@@ -619,9 +455,9 @@
 
         <!-- Smoked Meat -->
         <div class="menu-card reveal bg-brand-charcoal-light rounded-2xl overflow-hidden border border-white/5" style="transition-delay: 0.2s;">
-          <div class="relative h-56 sm:h-48 overflow-hidden">
-            <img src="https://static.wixstatic.com/media/6fe983_f98775bac9e0495989f33fffa1e664f7~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80/enc_jpg/quality_auto/DSC_0136-2.jpg"
-                 alt="Sandwich smoked meat tranché main style Montréal chez Bellepro's Laval" class="menu-img w-full h-full object-cover" loading="lazy" />
+          <div class="relative h-48 overflow-hidden border-b border-white/10 bg-brand-charcoal">
+            <img src="https://static.wixstatic.com/media/6fe983_39f5a0f530544545b9119c60e014cbc8~mv2.jpg/v1/fit/w_640,h_640,q_82,enc_jpg/smoked.jpg" srcset="https://static.wixstatic.com/media/6fe983_39f5a0f530544545b9119c60e014cbc8~mv2.jpg/v1/fit/w_400,h_400,q_82,enc_jpg/smoked.jpg 400w, https://static.wixstatic.com/media/6fe983_39f5a0f530544545b9119c60e014cbc8~mv2.jpg/v1/fit/w_640,h_640,q_82,enc_jpg/smoked.jpg 640w" sizes="(min-width: 1024px) 285px, (min-width: 640px) 45vw, 92vw"
+                 alt="Sliced smoked meat on bread" data-alt-en="Sliced smoked meat on bread" data-alt-fr="Viande fumée tranchée, servie en sandwich" class="menu-img w-full h-full object-cover" style="object-position: 50% 50%;" loading="lazy" decoding="async" />
             <div class="absolute top-3 left-3 bg-brand-red text-white font-heading text-xs uppercase tracking-wide px-3 py-1 rounded-full font-bold">
               <span data-en="Montreal Classic" data-fr="Classique Montréal">Montreal Classic</span>
             </div>
@@ -639,9 +475,9 @@
 
         <!-- Hot Dogs / Steamies -->
         <div class="menu-card reveal bg-brand-charcoal-light rounded-2xl overflow-hidden border border-white/5" style="transition-delay: 0.3s;">
-          <div class="relative h-56 sm:h-48 overflow-hidden">
-            <img src="https://static.wixstatic.com/media/6fe983_603bcfd45aa14af2b9f61e347abc5684~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80/enc_jpg/quality_auto/sous-marin%20r%C3%A9gulier.jpg"
-                 alt="Sous-marin Bellepro's Laval avec viandes fromage et legumes frais" class="menu-img w-full h-full object-cover" loading="lazy" />
+          <div class="relative h-48 overflow-hidden border-b border-white/10 bg-brand-charcoal">
+            <img src="https://static.wixstatic.com/media/6fe983_ec618fb65faa4c69a40287f8e00e6e2b~mv2.png/v1/fit/w_640,h_640,q_82,enc_jpg/steame.jpg" srcset="https://static.wixstatic.com/media/6fe983_ec618fb65faa4c69a40287f8e00e6e2b~mv2.png/v1/fit/w_400,h_400,q_82,enc_jpg/steame.jpg 400w, https://static.wixstatic.com/media/6fe983_ec618fb65faa4c69a40287f8e00e6e2b~mv2.png/v1/fit/w_640,h_640,q_82,enc_jpg/steame.jpg 640w" sizes="(min-width: 1024px) 285px, (min-width: 640px) 45vw, 92vw"
+                 alt="Two steamed hot dogs with coleslaw" data-alt-en="Two steamed hot dogs with coleslaw" data-alt-fr="Deux hot-dogs steamés garnis de salade de chou" class="menu-img w-full h-full object-cover" style="object-position: 50% 54%;" loading="lazy" decoding="async" />
           </div>
           <div class="p-6">
             <h3 class="font-display text-2xl text-white mb-2" data-en="HOT DOGS & STEAMIES" data-fr="HOT DOGS & STEAMIES">HOT DOGS & STEAMIES</h3>
@@ -669,64 +505,29 @@
 
   <!-- ═══ FAQ SECTION ═══ -->
   <section id="faq" class="py-20 md:py-28 bg-white">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Section Header -->
-      <div class="text-center mb-16 reveal">
-        <p class="font-heading text-brand-red uppercase tracking-widest text-sm font-bold mb-2"
-           data-en="Got Questions?" data-fr="Des Questions?">Got Questions?</p>
-        <h2 class="font-display text-4xl sm:text-5xl md:text-6xl text-brand-charcoal leading-tight"
-            data-en="FREQUENTLY ASKED QUESTIONS" data-fr="QUESTIONS FRÉQUEMMENT POSÉES">
-          FREQUENTLY ASKED QUESTIONS
-        </h2>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="font-display text-4xl text-brand-charcoal text-center mb-10" data-en="BELLEPROS LAVAL 440: QUICK ANSWERS" data-fr="BELLEPROS LAVAL 440 : EN BREF">BELLEPROS LAVAL 440: QUICK ANSWERS</h2>
+    <div class="space-y-4">
+      <div class="bg-brand-cream rounded-xl p-6 border border-brand-cream-dark">
+        <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="Where is Bellepros Laval 440?" data-fr="Où se trouve Bellepros Laval 440?">Where is Bellepros Laval 440?</h3>
+        <p class="text-brand-charcoal/70" data-en="Bellepros Laval 440 is at 5600 Boulevard Robert-Bourassa, Laval, QC H7E 0A5. Call 450-664-0025." data-fr="Bellepros Laval 440 est situé au 5600, boulevard Robert-Bourassa, Laval (Québec) H7E 0A5. Téléphone : 450-664-0025.">Bellepros Laval 440 is at 5600 Boulevard Robert-Bourassa, Laval, QC H7E 0A5. Call 450-664-0025.</p>
       </div>
-
-      <!-- FAQ Items -->
-      <div class="space-y-6">
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="What is the best poutine in Laval?" data-fr="Quelle est la meilleure poutine à Laval?">Quelle est la meilleure poutine à Laval?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="Bellepro's Laval offers the best poutine in Laval with fresh Quebec cheese curds, golden fries, and a rich homemade gravy prepared fresh daily. Come discover why our customers love us on Autoroute 440." data-fr="Bellepro's Laval offre la meilleure poutine de Laval avec des curds frais de fromagerie québécoise, des frites dorées, et une sauce maison préparée fraîche chaque jour. Venez découvrir pourquoi nos clients nous adorent sur l'autoroute 440."></p>
-        </div>
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark" style="transition-delay: 0.05s;">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="Where to eat poutine in the evening in Laval?" data-fr="Où manger une poutine en soirée à Laval?">Où manger une poutine en soirée à Laval?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="Bellepro's Laval is open 7 days a week, from 10:30 AM to 8 PM Monday to Wednesday and Sunday, until 9 PM Thursday and Saturday, and until 10 PM Friday. Delivery also available via DoorDash." data-fr="Bellepro's Laval est ouvert 7 jours sur 7, de 10h30 à 20h du lundi au mercredi et le dimanche, à 21h le jeudi et le samedi, et à 22h le vendredi. Livraison également disponible sur DoorDash."></p>
-        </div>
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark" style="transition-delay: 0.1s;">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="What fast food is open in the evening on Autoroute 440?" data-fr="Quel casse-croûte est ouvert en soirée sur l'autoroute 440?">Quel casse-croûte est ouvert en soirée sur l'autoroute 440?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="Bellepro's Laval is your go-to fast food spot on Autoroute 440, open until 8, 9 or 10 PM depending on the day. Enjoy our burgers, poutines and hot dogs." data-fr="Bellepro's Laval est votre casse-croûte de choix sur l'autoroute 440, ouvert en soirée jusqu'à 20h, 21h ou 22h selon la journée. Profitez de nos burgers, poutines et hot dogs."></p>
-        </div>
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark" style="transition-delay: 0.15s;">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="Where to find Montreal-style smoked meat in Laval?" data-fr="Où trouver du smoked meat style Montréal à Laval?">Où trouver du smoked meat style Montréal à Laval?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="For authentic Montreal-style smoked meat in Laval, look no further than Bellepro's Laval. Our sandwiches are prepared with hand-sliced smoked meat, for an unforgettable culinary experience." data-fr="Pour un smoked meat authentique style Montréal à Laval, ne cherchez pas plus loin que Bellepro's Laval. Nos sandwiches sont préparés avec de la viande fumée tranchée à la main, pour une expérience gustative inoubliable."></p>
-        </div>
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark" style="transition-delay: 0.2s;">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="Which restaurant delivers poutine on DoorDash in Laval?" data-fr="Quel restaurant livre de la poutine sur DoorDash à Laval?">Quel restaurant livre de la poutine sur DoorDash à Laval?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="Bellepro's Laval delivers delicious poutine and all your favorite dishes directly to your door via DoorDash. Order easily online for fast delivery across Laval." data-fr="Bellepro's Laval livre de la délicieuse poutine et tous vos plats préférés directement à votre porte via DoorDash. Commandez facilement en ligne pour une livraison rapide à travers Laval."></p>
-          <div class="flex flex-wrap gap-4 mt-3"><a href="https://www.doordash.com/en-CA/store/belle-pros-laval-635442/" target="_blank" rel="noopener noreferrer" class="text-brand-red font-semibold underline" data-en="Order on DoorDash" data-fr="Commander sur DoorDash">Commander sur DoorDash</a><a href="https://www.ubereats.com/ca-fr/store/bellepros-robert-bourassa/6S1rih2vTyGtem4FbrFBrA" target="_blank" rel="noopener noreferrer" class="text-brand-red font-semibold underline" data-en="Order on Uber Eats" data-fr="Commander sur Uber Eats">Commander sur Uber Eats</a></div>
-        </div>
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark" style="transition-delay: 0.25s;">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="What are the best smash burgers in Laval?" data-fr="Quels sont les meilleurs burgers smash à Laval?">Quels sont les meilleurs burgers smash à Laval?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="Bellepro's Laval is renowned for its smash burgers in Laval. Crispy patties, melted cheese, and fresh toppings, served on a perfectly toasted brioche bun. The perfect smash burger awaits you." data-fr="Bellepro's Laval est réputé pour ses burgers smash à Laval. Des galettes croustillantes, du fromage fondant et des garnitures fraîches, servis sur un pain brioché grillé à la perfection. Le burger smash parfait vous attend."></p>
-        </div>
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark" style="transition-delay: 0.3s;">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="Where to eat a good sub in Laval?" data-fr="Où manger un bon sous-marin à Laval?">Où manger un bon sous-marin à Laval?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="For a delicious sub in Laval, visit Bellepro's Laval. We offer a variety of classic and special subs, prepared with fresh, quality ingredients, perfect for a quick and tasty meal." data-fr="Pour un sous-marin savoureux à Laval, visitez Bellepro's Laval. Nous proposons une variété de sous-marins classiques et spéciaux, préparés avec des ingrédients frais et de qualité, parfaits pour un repas rapide et délicieux."></p>
-        </div>
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark" style="transition-delay: 0.35s;">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="What's on the menu at Bellepro's Laval?" data-fr="Bellepro's Laval propose quoi au menu?">Bellepro's Laval propose quoi au menu?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="The menu at Bellepro's Laval is extensive and includes various poutines, smash burgers, smoked meat, classic hot dogs (steamies, toasties), gyros, pogos, and more. There's something for everyone, always prepared with fresh ingredients." data-fr="Le menu de Bellepro's Laval est vaste et inclut des poutines variées, des burgers smash, du smoked meat, des hot dogs classiques (steamies, toasties), des gyros, des pogos et plus encore. Il y en a pour tous les goûts, toujours préparé avec des ingrédients frais."></p>
-        </div>
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark" style="transition-delay: 0.4s;">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="What are the opening hours for Bellepro's Laval?" data-fr="Quelles sont les heures d'ouverture de Bellepro's Laval?">Quelles sont les heures d'ouverture de Bellepro's Laval?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="Bellepro's Laval is open 7 days a week, from 10:30 AM to 8 PM Monday to Wednesday and Sunday, until 9 PM Thursday and Saturday, and until 10 PM Friday." data-fr="Bellepro's Laval est ouvert 7 jours sur 7, de 10h30 à 20h du lundi au mercredi et le dimanche, à 21h le jeudi et le samedi, et à 22h le vendredi."></p>
-        </div>
-        <div class="reveal bg-brand-cream rounded-xl p-6 border border-brand-cream-dark" style="transition-delay: 0.45s;">
-          <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="Does Bellepro's Laval offer delivery?" data-fr="Bellepro's Laval offre-t-il la livraison?">Bellepro's Laval offre-t-il la livraison?</h3>
-          <p class="text-brand-charcoal/70 text-sm leading-relaxed" data-en="Yes, Bellepro's Laval offers home delivery via DoorDash. You can order directly from our online menu on DoorDash and have your favorite dishes delivered quickly in Laval." data-fr="Oui, Bellepro's Laval offre la livraison à domicile via DoorDash. Vous pouvez commander directement depuis notre menu en ligne sur DoorDash et vous faire livrer vos plats préférés rapidement à Laval."></p>
-          <div class="flex flex-wrap gap-4 mt-3"><a href="https://www.doordash.com/en-CA/store/belle-pros-laval-635442/" target="_blank" rel="noopener noreferrer" class="text-brand-red font-semibold underline" data-en="Order on DoorDash" data-fr="Commander sur DoorDash">Commander sur DoorDash</a><a href="https://www.ubereats.com/ca-fr/store/bellepros-robert-bourassa/6S1rih2vTyGtem4FbrFBrA" target="_blank" rel="noopener noreferrer" class="text-brand-red font-semibold underline" data-en="Order on Uber Eats" data-fr="Commander sur Uber Eats">Commander sur Uber Eats</a></div>
-        </div>
+      <div class="bg-brand-cream rounded-xl p-6 border border-brand-cream-dark">
+        <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="What are the opening hours?" data-fr="Quelles sont les heures d’ouverture?">What are the opening hours?</h3>
+        <p class="text-brand-charcoal/70" data-en="Open daily at 10:30 a.m. Closing: 8 p.m. Monday to Wednesday and Sunday, 9 p.m. Thursday and Saturday, and 10 p.m. Friday." data-fr="Ouvert tous les jours à 10 h 30. Fermeture à 20 h du lundi au mercredi et le dimanche, à 21 h le jeudi et le samedi, et à 22 h le vendredi.">Open daily at 10:30 a.m. Closing: 8 p.m. Monday to Wednesday and Sunday, 9 p.m. Thursday and Saturday, and 10 p.m. Friday.</p>
+      </div>
+      <div class="bg-brand-cream rounded-xl p-6 border border-brand-cream-dark">
+        <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="What’s on the menu?" data-fr="Qu’est-ce qu’il y a au menu?">What’s on the menu?</h3>
+        <p class="text-brand-charcoal/70" data-en="The menu includes poutine, burgers, smoked meat, hot dogs and subs." data-fr="Le menu comprend des poutines, des burgers, du smoked meat, des hot-dogs et des sous-marins.">The menu includes poutine, burgers, smoked meat, hot dogs and subs.</p>
+      </div>
+      <div class="bg-brand-cream rounded-xl p-6 border border-brand-cream-dark">
+        <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2" data-en="Can I order for pickup or delivery?" data-fr="Puis-je commander pour emporter ou en livraison?">Can I order for pickup or delivery?</h3>
+        <p class="text-brand-charcoal/70" data-en="Order online for pickup. Check DoorDash or Uber Eats for delivery availability at your address." data-fr="Commandez en ligne pour emporter. Vérifiez la disponibilité de la livraison à votre adresse sur DoorDash ou Uber Eats.">Order online for pickup. Check DoorDash or Uber Eats for delivery availability at your address.</p>
       </div>
     </div>
-  </section>
+    <nav class="flex flex-wrap gap-4 mt-6 text-sm font-semibold underline" aria-label="Menu and ordering / Menu et commande"><a href="#menu" data-en="View menu" data-fr="Voir le menu">View menu</a><a href="https://mylightspeed.app/XURCMOEX/C-ordering/menu" data-en="Order for pickup" data-fr="Commander pour emporter">Order for pickup</a><a href="https://www.doordash.com/en-CA/store/belle-pros-laval-635442/">DoorDash</a><a href="https://www.ubereats.com/ca-fr/store/bellepros-robert-bourassa/6S1rih2vTyGtem4FbrFBrA">Uber Eats</a></nav>
+  </div>
+</section>
 
   <!-- ═══ LOCATION & HOURS ═══ -->
   <section id="location" class="py-20 md:py-28 bg-white">
@@ -932,6 +733,9 @@
       // Swap every element with data-en / data-fr
       document.querySelectorAll('[data-en][data-fr]').forEach(el => {
         el.textContent = el.dataset[lang];
+      });
+      document.querySelectorAll('img[data-alt-en][data-alt-fr]').forEach(img => {
+        img.alt = lang === 'fr' ? img.dataset.altFr : img.dataset.altEn;
       });
 
       // Update toggle visual state
